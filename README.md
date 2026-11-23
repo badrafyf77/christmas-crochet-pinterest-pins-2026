@@ -2,7 +2,7 @@
 
 ## November 23–29, 2026
 
-Use [the 42-pin CSV](pinterest-pins-2026-11-23-to-29.csv) for six Pins a day, alternating between the tree-gnome pattern and the 60-pattern collection. Each Pin uses its own newly AI-generated image in [the November 23–29 image folder](images/2026-11-23-to-29-new), fresh copy and a distinct tracking link. The new images are styled visualizations of the patterns. Times are 14:00, 15:30, 17:00, 18:30, 20:00 and 21:30 UTC, which match Africa/Casablanca local time on these dates. Upload before the first scheduled time; adjust any timestamps that have passed before importing. These are proposed publication times, not confirmed bookings.
+The 42-pin CSV is stored locally. Each Pin uses its own newly AI-generated image in [the November 23–29 image folder](images/2026-11-23-to-29-new), fresh copy and a distinct tracking link. The new images are styled visualizations of the patterns. Times are 14:00, 15:30, 17:00, 18:30, 20:00 and 21:30 UTC, which match Africa/Casablanca local time on these dates. Adjust any timestamps that have passed before importing. These are proposed publication times, not confirmed bookings.
 
 40 different image pins and a Pinterest bulk-upload CSV. This repository hosts the public images used by the CSV.
 
